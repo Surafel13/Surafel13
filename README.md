@@ -59,29 +59,37 @@ A modern and responsive portfolio website designed to showcase my technical skil
 
 **Live Demo:** [View Portfolio ↗](https://my-portfolio-beta-ruddy-17.vercel.app/)
 
-### 02. Full-Stack Clinic Appointment Application
+---
+
+### 02. Job Portal Web Application
+
+A full-stack job portal platform connecting job seekers and employers through job listings, application management, and user dashboards.
+
+**Core Stack:** React · TypeScript · Node.js · Express.js · MongoDB · Redis · JWT
+
+**Code Base:** [View Application ↗](https://github.com/Surafel13/Job-Portal-Application)
+
+---
+
+### 03. Sheger Shop – Full-Stack E-Commerce Application
+
+A full-stack online shopping platform designed to provide customers with a seamless shopping experience, including product browsing, shopping cart management, and order processing.
+
+**Core Stack:** React · TypeScript · Node.js · Express.js · MongoDB
+
+**Code Base:** [View Application ↗](https://github.com/Surafel13/Online-Shopping-web-application-)
+
+---
+
+### 04. Full-Stack Clinic Appointment Application
 
 A full-stack management system that enables patient appointments, doctor scheduling, and administrative management.
 
-**Core Stack:** React · Node.js · Express.js · MongoDB · JWT
+**Core Stack:** React · Node.js · Express.js · PostgreSQL · JWT
 
-**Live Demo:** [View Application ↗](https://clinic-appointment-web-app.vercel.app/)
+**Code Base:** [View Application ↗](https://github.com/Surafel13/clinic-appointment-system)
 
-### 03. Amazon UI Architecture Clone
-
-A recreation of the Amazon storefront interface, focusing on reusable components, responsive layouts, and frontend architecture.
-
-**Core Stack:** React · Bootstrap · CSS3
-
-**Live Demo:** [View Application ↗](https://amazone-ui-clone-v29y.vercel.app/)
-
-### 04. Apple UI Layout Clone
-
-A frontend reconstruction of the Apple homepage, focusing on minimal design principles, responsive layouts, and modern typography.
-
-**Core Stack:** React · CSS3
-
-**Live Demo:** [View Application ↗](https://apple-frontend-clone-mu.vercel.app/)
+---
 
 ### 05. BirrFlow – Expense Tracker Mobile App
 
@@ -93,10 +101,9 @@ A personal finance management mobile application for tracking income, expenses, 
 
 ---
 
-
 ## Connect & Collaborate
 
-I am open to meaningful collaborations, software development opportunities, and technical discussions.
+I am open to meaningful collaborations, software development opportunities, internships, and technical discussions.
 
 <p align="center">
 <a href="mailto:tesfayesurafel18@gmail.com">
